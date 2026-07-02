@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Admin Overview.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminChangePass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Client Profile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Client Change password.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ClientEditProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ClientLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ClientNotifications.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ClientPendingReq.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TechnicianChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TechnicianEditProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TechnicianFindClient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TechnicianHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TechnicianLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ClientRegister.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ClientProblemSelection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TechnicianRegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Technician_Profile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,519 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\clientproblemselection.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:clientproblemselection.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\client profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:client profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\admin overview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:admin overview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\technician_profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technician_profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\technicianfindclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technicianfindclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\clientproblemselection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:clientproblemselection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\technicianhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technicianhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\clientpendingreq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:clientpendingreq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\clienteditprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:clienteditprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\client change password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:client change password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\technicianregisterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technicianregisterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\technicianlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technicianlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\technicianeditprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technicianeditprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\technicianchangepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technicianchangepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\clientregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:clientregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\clientnotifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:clientnotifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\client change password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:client change password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\technician_profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technician_profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\technicianhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technicianhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\technicianeditprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technicianeditprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\adminlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:adminlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\clientpendingreq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:clientpendingreq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\clientlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:clientlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\technicianchangepassword.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technicianchangepassword.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\technicianchangepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:technicianchangepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\admin overview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:admin overview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\clientpendingreq.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:clientpendingreq.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|d:\\modified\\technician_cordination_system\\technician_cordination_system\\adminchangepass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:adminchangepass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\adminchangepass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:adminchangepass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{078B07CC-705D-3218-C8AB-2ED1D76C7FBB}|choseOPtion.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientProblemSelection.Designer.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientProblemSelection.Designer.cs",
+              "RelativeDocumentMoniker": "ClientProblemSelection.Designer.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientProblemSelection.Designer.cs",
+              "RelativeToolTip": "ClientProblemSelection.Designer.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAowA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T10:49:47.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientPendingReq.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientPendingReq.cs",
+              "RelativeDocumentMoniker": "ClientPendingReq.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientPendingReq.cs [Design]",
+              "RelativeToolTip": "ClientPendingReq.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T18:03:43.763Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TechnicianHistory.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianHistory.cs",
+              "RelativeDocumentMoniker": "TechnicianHistory.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianHistory.cs [Design]",
+              "RelativeToolTip": "TechnicianHistory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:55:11.543Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientProblemSelection.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientProblemSelection.cs",
+              "RelativeDocumentMoniker": "ClientProblemSelection.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientProblemSelection.cs [Design]",
+              "RelativeToolTip": "ClientProblemSelection.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T18:04:29.818Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TechnicianFindClient.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianFindClient.cs",
+              "RelativeDocumentMoniker": "TechnicianFindClient.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianFindClient.cs [Design]",
+              "RelativeToolTip": "TechnicianFindClient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T18:49:54.979Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Technician_Profile.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Technician_Profile.cs",
+              "RelativeDocumentMoniker": "Technician_Profile.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Technician_Profile.cs [Design]",
+              "RelativeToolTip": "Technician_Profile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:49:17.587Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Admin Overview.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Admin Overview.cs",
+              "RelativeDocumentMoniker": "Admin Overview.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Admin Overview.cs [Design]",
+              "RelativeToolTip": "Admin Overview.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T14:42:28.658Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Client Profile.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Client Profile.cs",
+              "RelativeDocumentMoniker": "Client Profile.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Client Profile.cs [Design]",
+              "RelativeToolTip": "Client Profile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T06:45:44.732Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClientEditProfile.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientEditProfile.cs",
+              "RelativeDocumentMoniker": "ClientEditProfile.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientEditProfile.cs [Design]",
+              "RelativeToolTip": "ClientEditProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:55:42.409Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Client Change password.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Client Change password.cs",
+              "RelativeDocumentMoniker": "Client Change password.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Client Change password.cs [Design]",
+              "RelativeToolTip": "Client Change password.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:45:53.951Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TechnicianRegisterForm.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianRegisterForm.cs",
+              "RelativeDocumentMoniker": "TechnicianRegisterForm.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianRegisterForm.cs [Design]",
+              "RelativeToolTip": "TechnicianRegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T10:10:47.225Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TechnicianLogin.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianLogin.cs",
+              "RelativeDocumentMoniker": "TechnicianLogin.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianLogin.cs [Design]",
+              "RelativeToolTip": "TechnicianLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T09:43:56.147Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TechnicianEditProfile.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianEditProfile.cs",
+              "RelativeDocumentMoniker": "TechnicianEditProfile.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianEditProfile.cs [Design]",
+              "RelativeToolTip": "TechnicianEditProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T18:49:41.804Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TechnicianChangePassword.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianChangePassword.cs",
+              "RelativeDocumentMoniker": "TechnicianChangePassword.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianChangePassword.cs [Design]",
+              "RelativeToolTip": "TechnicianChangePassword.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:32:43.36Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClientRegister.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientRegister.cs",
+              "RelativeDocumentMoniker": "ClientRegister.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientRegister.cs [Design]",
+              "RelativeToolTip": "ClientRegister.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T18:05:13.407Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientNotifications.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientNotifications.cs",
+              "RelativeDocumentMoniker": "ClientNotifications.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientNotifications.cs [Design]",
+              "RelativeToolTip": "ClientNotifications.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T09:59:00.999Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TechnicianHistory.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianHistory.cs",
+              "RelativeDocumentMoniker": "TechnicianHistory.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianHistory.cs",
+              "RelativeToolTip": "TechnicianHistory.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAIwHQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T04:34:50.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TechnicianEditProfile.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianEditProfile.cs",
+              "RelativeDocumentMoniker": "TechnicianEditProfile.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianEditProfile.cs",
+              "RelativeToolTip": "TechnicianEditProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:49:54.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ClientPendingReq.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientPendingReq.cs",
+              "RelativeDocumentMoniker": "ClientPendingReq.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientPendingReq.cs",
+              "RelativeToolTip": "ClientPendingReq.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwEIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T07:21:00.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Client Change password.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Client Change password.cs",
+              "RelativeDocumentMoniker": "Client Change password.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Client Change password.cs",
+              "RelativeToolTip": "Client Change password.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:59:47.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TechnicianChangePassword.Designer.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianChangePassword.Designer.cs",
+              "RelativeDocumentMoniker": "TechnicianChangePassword.Designer.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianChangePassword.Designer.cs",
+              "RelativeToolTip": "TechnicianChangePassword.Designer.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAqwMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:28:56.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TechnicianChangePassword.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianChangePassword.cs",
+              "RelativeDocumentMoniker": "TechnicianChangePassword.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\TechnicianChangePassword.cs",
+              "RelativeToolTip": "TechnicianChangePassword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:32:46.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClientPendingReq.Designer.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientPendingReq.Designer.cs",
+              "RelativeDocumentMoniker": "ClientPendingReq.Designer.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientPendingReq.Designer.cs",
+              "RelativeToolTip": "ClientPendingReq.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T05:40:54.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Admin Overview.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Admin Overview.cs",
+              "RelativeDocumentMoniker": "Admin Overview.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Admin Overview.cs",
+              "RelativeToolTip": "Admin Overview.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:17:22.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminChangePass.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\AdminChangePass.cs",
+              "RelativeDocumentMoniker": "AdminChangePass.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\AdminChangePass.cs",
+              "RelativeToolTip": "AdminChangePass.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:27:44.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Technician_Profile.cs",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Technician_Profile.cs",
+              "RelativeDocumentMoniker": "Technician_Profile.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Technician_Profile.cs",
+              "RelativeToolTip": "Technician_Profile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T14:37:16.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminChangePass.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\AdminChangePass.cs",
+              "RelativeDocumentMoniker": "AdminChangePass.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\AdminChangePass.cs [Design]",
+              "RelativeToolTip": "AdminChangePass.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:48:00.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminLogin.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\AdminLogin.cs",
+              "RelativeDocumentMoniker": "AdminLogin.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\AdminLogin.cs [Design]",
+              "RelativeToolTip": "AdminLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:02:28.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClientLogin.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientLogin.cs",
+              "RelativeDocumentMoniker": "ClientLogin.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\ClientLogin.cs [Design]",
+              "RelativeToolTip": "ClientLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T18:03:01.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\modified\\technician_Cordination_System\\technician_Cordination_System\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T18:00:55.316Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
